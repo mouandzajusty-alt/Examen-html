@@ -1,0 +1,295 @@
+.body{
+background : #f9fafb;
+}
+.logo{
+    border: 2px solid black;
+    height: 150px;
+    width: 100%;
+    color: black;
+    font-size: 20px;
+    background-color: teal;
+    border-radius: 6px;
+}
+.nav{
+    font-size: 15px;
+    text-align: right;
+    align-items: flex-start;
+    margin-top: 0;
+    padding: 10px;
+
+    
+}
+.id{
+    font-family: 15px;
+   text-align: center;
+}
+
+.header{
+    display: flex;
+}
+.ad{
+    width: 100%;
+    margin: 20px auto;
+    align-items: center;
+   border: 2px solid whitesmoke;
+   border-radius: 6px;
+
+}
+.para{
+    border: 2px solid black;
+    border-radius: 5px;
+    height: 150px;
+    width: 100%;
+    text-align: center;
+    background-color: teal;
+}
+.hello{
+    border-radius: 8px;
+}
+.od{
+    font-size: 25px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+
+}
+.contentrect2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    width: 90%;
+    margin: 40px auto;
+
+}.rect2{
+    border: 2px solid black;
+    height: 400px;
+    border-radius: 8px;
+}
+.contentrect3{
+    
+    
+    margin: 40px auto;
+    gap: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+     justify-content: center;
+     align-items: center;  
+}
+.rect3{
+   border: 2px solid black;
+   width: 85%;
+   height: 150px;
+   border-radius: 8px;
+   background-color: teal;
+    
+}
+.ile{
+    text-align: center;
+    color: #111827;
+}
+.contentrect4{
+     display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    width: 90%;
+    margin: 40px auto;
+   
+}
+.rect4{
+     border: 2px solid red;
+    height: 250px;
+    border-radius: 8px;
+}
+.p{
+    font-size: 25px;
+    color: red;
+    text-align: center;
+}
+.holy{
+    color: black;
+    text-align: center;
+}
+.rond{
+    text-align: center;
+    align-items: center;
+}
+.zo{
+    border-radius: 6px;
+    color: whitesmoke;
+    background-color: black;   
+}
+.foto{
+     
+    height: 300px;
+    border-radius: 8px;
+     width: 100%;
+     gap: 20px  auto;
+}
+.fifa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.zoe{
+    border-radius: 6px;
+    height: 350px;
+    width: 50%;
+    margin: 20px;
+}
+.muscle{
+   font-size: 20px;
+   text-align: center;
+}
+.eli{
+    font-size: 20px;
+    gap: 10px ;
+    margin: 20px auto;
+   
+}
+
+.zi{
+      border-radius: 6px;
+    height: 350px;
+    width: 50%;
+    margin: 20px;
+}
+.fif{
+    display: flex;
+}
+.za{
+    height:350px ;
+    width: 50%;
+    border-radius: 6px;
+}
+.fi{
+    display: flex;
+    flex-direction: row-reverse;
+}
+.fo{
+   border-radius: 6px;
+    height: 350px;
+    width: 50%;
+    margin: 20px; 
+}
+.back{
+    border: 2px solid black;
+    height: 600px;
+    width: 43%;
+    border-radius: 6px;
+    margin: auto;
+    gap: 20px;
+    background-color: aquamarine;
+    text-align: center;
+    
+    
+}
+.sousou{
+    text-align: center;
+}
+
+
+.label{
+    font-size: 12px;
+    margin-top: 5px;
+    margin-top: 10px;
+    color: #555;
+}
+.input{
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px;
+    outline: none;
+}
+.pr{
+    text-align: center;
+    border: 2px solid black;
+    margin: 20px auto;
+    background-color:teal ;
+    border-radius: 6px;
+}
+.huiler{
+    margin: 6px;
+    
+}
+@media(max-width:768px){
+    .contentrect2{
+        grid-template-columns: 1fr ;
+    }
+    .contentrect3{
+        grid-template-columns: 1fr 1fr;
+        
+    }
+    .contentrect4{
+        grid-template-columns:1fr ;
+    }
+    .label{
+        width: 15%;  
+    }
+    .pr{
+        flex-direction: column;
+        align-items: center;
+        width: 80%;
+      
+    }
+   
+
+}
+@media(max-width:590px){
+    .contentrect2{
+        grid-template-columns: 1fr;
+    }
+    .contentrect3{
+        grid-template-columns: 1fr;
+    }
+    .contentrect4{
+        grid-template-columns: 1fr;
+    }
+    .para{
+       display: flex;
+       align-items: center;     
+    }
+    .label{
+        width: 100%;
+        display: block;
+        box-sizing: border-box;
+    }
+    .form{
+        width: 100%;
+        padding: 1rem;
+    }
+    .pr{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+    }
+   
+}
+
+
+
+@media(max-width:900px){
+    .contentrect2{
+        grid-template-columns: repeat(3,1);
+
+    }
+    .contentrect3{
+        grid-template-columns: repeat(2,1);
+
+    }
+    .contentrect4{
+        grid-template-columns: repeat(3,1);
+
+    }
+}
+
+
+
+
+
+
+
+
+   
+
